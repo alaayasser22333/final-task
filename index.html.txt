@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>الذكاء الاصطناعي</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>الذكاء الاصطناعي</h1>
+<p>كيف يغير التكنولوجيا حياتنا اليومية؟</p>
+<button id="welcomeBtn">اضغطي للترحيب</button>
+<p id="welcomeMsg"></p>
+<button id="colorBtn">غير لون الخلفية</button>
+</header>
+<main>
+<section>
+<h2>ما هو الذكاء الاصطناعي؟</h2>
+<p>الذكاء الاصطناعي هو فرع من علوم الحاسب يهدف إلى جعل الأجهزة قادرة على التفكير والتعلم واتخاذ القرارات مثل الإنسان.</p>
+<button id="toggleBtn">إظهار / إخفاء القسم</button>
+<div id="moreInfo">
+<p>يستخدم الذكاء الاصطناعي في التعليم والطب والتجارة ويساعد في تسهيل الحياة اليومية.</p>
+</div>
+</section>
+<section>
+<h2>أهم استخداماته</h2>
+<table>
+<tr><th>المجال</th><th>المثال</th></tr>
+<tr><td>التعليم</td><td>تطبيقات التعلم الذكي</td></tr>
+<tr><td>الطب</td><td>تشخيص الأمراض</td></tr>
+<tr><td>الحياة اليومية</td><td>المساعدات الصوتية</td></tr>
+</table>
+</section>
+</main>
+<footer><p>إعداد :الاء ياسر عبدالفتاح عبدالفتاح انور:   | Final Task</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
